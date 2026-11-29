@@ -10,14 +10,14 @@ window.SITE_CONFIG = {
   tagline: "Connecting Local Talent with Nearby Opportunities",
 
   // Contact Details
-  phoneDisplay: "+91 76980 40168",
-  phoneHref: "+917698040168",
-  email: "dengada555@gmail.com",
+  phoneDisplay: "+91 63533 38444",
+  phoneHref: "+916353338444",
+  email: "ashok2012@gmail.com",
   address: "Vapi, Gujarat, India",
   workingHours: "Mon - Sat: 9:30 AM - 6:30 PM",
 
   // WhatsApp Chat Button (country code + number, no + or spaces)
-  whatsappNumber: "917698040168",
+  whatsappNumber: "916353338444",
   whatsappDefaultMessage:
     "Hello Maru Jobs team, I would like to inquire about current job openings.",
 
