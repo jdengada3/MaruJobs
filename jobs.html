@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Current Jobs — Maru Jobs</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Current Job Openings</h1>
+        <p>Browse nearby openings updated manually by the Maru Jobs team—always fresh without needing to redeploy the website.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="jobs-source-notice" class="notice">Loading current openings...</div>
+
+        <div class="filter-bar">
+          <input id="job-search" class="input" type="search" placeholder="Search job title, company, or skills..." aria-label="Search jobs" />
+          <select id="job-category" class="select" aria-label="Filter by category">
+            <option value="">All Categories</option>
+          </select>
+          <select id="job-location" class="select" aria-label="Filter by location">
+            <option value="">All Locations</option>
+          </select>
+          <button id="job-reset" type="button" class="btn btn-outline">Reset</button>
+        </div>
+
+        <div id="jobs-list" class="grid-2"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/jobs.js"></script>
+</body>
+</html>

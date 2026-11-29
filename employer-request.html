@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employer Hiring Request — Maru Jobs</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Employer Hiring Request</h1>
+        <p>Need reliable local staff? Submit your job requirement via our Google Form and our team will connect you with suitable candidates.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="employer-form-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const cfg = window.SITE_CONFIG || {};
+      const container = document.getElementById("employer-form-container");
+      if (cfg.employerFormEmbedUrl) {
+        container.innerHTML = `
+          <iframe class="embed-frame" src="${cfg.employerFormEmbedUrl}" title="Employer Hiring Request Google Form" loading="lazy">Loading…</iframe>
+          <p style="margin-top:0.75rem;">Having trouble viewing the form? <a href="${cfg.employerFormDirectUrl || cfg.employerFormEmbedUrl}" target="_blank" rel="noopener noreferrer">Open Google Form in a new tab</a>.</p>
+        `;
+      } else {
+        container.innerHTML = `
+          <div class="card">
+            <h3>Google Form Setup Pending</h3>
+            <p>Paste your Google Form <strong>Embed URL</strong> into <code>assets/js/config.js</code> (<code>employerFormEmbedUrl</code>) to display your Employer Hiring Request form directly here.</p>
+            <div class="btn-group" style="margin-top:1rem;">
+              <a class="btn btn-primary" href="${cfg.employerFormDirectUrl || "https://docs.google.com/forms/"}" target="_blank" rel="noopener noreferrer">Create / Open Google Form</a>
+              <a class="btn btn-whatsapp" href="${window.MaruJobs.buildWhatsAppUrl("Hello Maru Jobs, I want to post a hiring requirement for my business.")}" target="_blank" rel="noopener noreferrer">Send Requirement on WhatsApp</a>
+            </div>
+          </div>
+        `;
+      }
+    });
+  </script>
+</body>
+</html>

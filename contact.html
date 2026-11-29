@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Maru Jobs</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Reach out to Ashok Maru and the Maru Jobs team by phone, WhatsApp, email, or visit our office.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <h3>Office Details</h3>
+          <p><strong>Firm:</strong> <span data-config="brandName">Maru Jobs</span></p>
+          <p><strong>Founder:</strong> <span data-config="founderName">Ashok Maru</span></p>
+          <p><strong>Address:</strong> <span data-config="address"></span></p>
+          <p><strong>Hours:</strong> <span data-config="workingHours"></span></p>
+          <p><strong>Phone:</strong> <a id="contact-phone-link" href="#"><span data-config="phoneDisplay"></span></a></p>
+          <p><strong>Email:</strong> <a id="contact-email-link" href="#"><span data-config="email"></span></a></p>
+          <div class="btn-group" style="margin-top:1.25rem;">
+            <a id="contact-wa-btn" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+            <a class="btn btn-outline" href="candidate-registration.html">Candidate Form</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Find Us on Google Maps</h3>
+          <iframe id="google-map-frame" class="map-frame" title="Maru Jobs Office Location on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const cfg = window.SITE_CONFIG || {};
+      const phoneLink = document.getElementById("contact-phone-link");
+      const emailLink = document.getElementById("contact-email-link");
+      const waBtn = document.getElementById("contact-wa-btn");
+      const mapFrame = document.getElementById("google-map-frame");
+
+      if (phoneLink && cfg.phoneHref) phoneLink.href = "tel:" + cfg.phoneHref;
+      if (emailLink && cfg.email) emailLink.href = "mailto:" + cfg.email;
+      if (waBtn && window.MaruJobs) waBtn.href = window.MaruJobs.buildWhatsAppUrl();
+      if (mapFrame && cfg.googleMapsEmbedUrl) mapFrame.src = cfg.googleMapsEmbedUrl;
+    });
+  </script>
+</body>
+</html>
