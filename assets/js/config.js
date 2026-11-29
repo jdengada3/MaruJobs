@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
   // Contact Details
   phoneDisplay: "+91 63533 38444",
   phoneHref: "+916353338444",
-  email: "ashok2012@gmail.com",
+  email: "maru.ashok2012@gmail.com",
   address: "Vapi, Gujarat, India",
   workingHours: "Mon - Sat: 9:30 AM - 6:30 PM",
 
