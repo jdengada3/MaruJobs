@@ -159,9 +159,9 @@
         const res = await fetch(cfg.jobsSheetCsvUrl, { cache: "no-store" });
         if (!res.ok) throw new Error("Failed to fetch Google Sheet");
         const csvText = await res.text();
-        allJobs = parseCsv(csvText).filter(
-          (j) => (j.Status || "Open").toLowerCase() !== "closed"
-        );
+        allJobs = parseCsv(csvText)
+          .filter((j) => (j.Status || "Open").toLowerCase() !== "closed")
+          .reverse();
         if (statusBanner) {
           statusBanner.innerHTML =
             "<strong>Live Openings</strong>";
