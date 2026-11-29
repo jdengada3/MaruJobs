@@ -164,7 +164,7 @@
         );
         if (statusBanner) {
           statusBanner.innerHTML =
-            "<strong>Live Openings:</strong> Loaded directly from Maru Jobs Google Sheet (updates automatically without redeploying).";
+            "<strong>Live Openings</strong>";
         }
       } catch (err) {
         allJobs = SAMPLE_JOBS;
