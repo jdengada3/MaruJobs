@@ -153,7 +153,22 @@ main {
 .hero {
   background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0f766e 100%);
   color: #fff;
-  padding: 4.5rem 0 4rem;
+  padding: 2rem 0 3.75rem;
+}
+
+.hero-banner-wrap {
+  background: #ffffff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  margin-bottom: 2.25rem;
+}
+
+.hero-banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .hero-grid {
@@ -548,6 +563,15 @@ main {
 }
 
 @media (max-width: 760px) {
+  .hero {
+    padding: 1.25rem 0 2.75rem;
+  }
+
+  .hero-banner-wrap {
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+  }
+
   .nav-toggle {
     display: inline-flex;
   }
